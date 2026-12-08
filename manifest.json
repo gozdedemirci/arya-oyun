@@ -1,0 +1,15 @@
+{
+  "name": "Arya ile Gözde Hala'nın Maceraları",
+  "short_name": "Arya'nın Macerası",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#CFEAF7",
+  "theme_color": "#8F7FE0",
+  "lang": "tr",
+  "icons": [
+    { "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "assets/icon.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
